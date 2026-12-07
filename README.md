@@ -31,14 +31,15 @@ I'm a Junior Data Engineer passionate about building reliable data pipelines, de
 ![Google BigQuery](https://img.shields.io/badge/Google_BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
 ![DynamoDB](https://img.shields.io/badge/Amazon_DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
 
+
 ### ⚙️ Data Engineering & Integration
 
-![ETL](https://img.shields.io/badge/ETL-0078D4?style=for-the-badge)
-![ELT](https://img.shields.io/badge/ELT-0066A1?style=for-the-badge)
+![ETL](https://img.shields.io/badge/ETL-007ACC?style=for-the-badge)
+![ELT](https://img.shields.io/badge/ELT-6C63FF?style=for-the-badge)
 ![CDC](https://img.shields.io/badge/CDC-6A5ACD?style=for-the-badge)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
-![Integrate.io](https://img.shields.io/badge/Integrate.io-3366CC?style=for-the-badge)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![dbt](https://img.shields.io/badge/DBT-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![Integrate.io](https://img.shields.io/badge/INTEGRATE.IO-3867C8?style=for-the-badge)
+![Databricks](https://img.shields.io/badge/DATABRICKS-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 
 ### ☁️ Cloud & DevOps
 
