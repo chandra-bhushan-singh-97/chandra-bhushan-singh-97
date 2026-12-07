@@ -2,9 +2,9 @@
 
 ### 💻 Data Engineer | Python | SQL | Snowflake | AWS | BigQuery
 
-I'm a Junior Data Engineer passionate about building reliable data pipelines, developing ETL/ELT workflows, and transforming raw data into meaningful insights using modern data technologies.
+I'm a Data Engineer passionate about building reliable data pipelines, developing ETL/ELT workflows, and transforming raw data into meaningful insights using modern data technologies.
 
-- 💼 Working as a Junior Data Engineer
+- 💼 Working as a Data Engineer
 - 🐍 Building data solutions using Python and SQL
 - ❄️ Working with Snowflake and data integration workflows
 - ☁️ Exploring AWS cloud services and Google BigQuery
