@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Chandra Bhushan Singh
 
-### 💻 Junior Data Engineer | Python | SQL | Snowflake | AWS | BigQuery
+### 💻 Data Engineer | Python | SQL | Snowflake | AWS | BigQuery
 
 I'm a Junior Data Engineer passionate about building reliable data pipelines, developing ETL/ELT workflows, and transforming raw data into meaningful insights using modern data technologies.
 
