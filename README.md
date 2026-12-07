@@ -37,7 +37,7 @@ I'm a Junior Data Engineer passionate about building reliable data pipelines, de
 ![ETL](https://img.shields.io/badge/ETL-007ACC?style=for-the-badge)
 ![ELT](https://img.shields.io/badge/ELT-6C63FF?style=for-the-badge)
 ![CDC](https://img.shields.io/badge/CDC-6A5ACD?style=for-the-badge)
-![dbt](https://img.shields.io/badge/DBT-FF694B?style=for-the-badge&logo=dbt&logoColor=white)
+![dbt](https://img.shields.io/badge/DBT-FF694B?style=for-the-badge)
 ![Integrate.io](https://img.shields.io/badge/INTEGRATE.IO-3867C8?style=for-the-badge)
 ![Databricks](https://img.shields.io/badge/DATABRICKS-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 
